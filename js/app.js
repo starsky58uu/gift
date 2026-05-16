@@ -1,0 +1,1 @@
+function App(){return React.createElement("main",{className:"relative"},React.createElement(Hero,null),React.createElement(WaxSealLetter,null),React.createElement(FanArtSpotlight,null),React.createElement(Footer,null))}const root=ReactDOM.createRoot(document.getElementById("root"));root.render(React.createElement(App,null));

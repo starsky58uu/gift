@@ -1,0 +1,7 @@
+# Backup of pre-compression photos (26MB) — keep locally, don't push
+images/photos/original/
+
+# Node / build artifacts (in case you ever install deps)
+node_modules/
+.DS_Store
+Thumbs.db
